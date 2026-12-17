@@ -1,0 +1,14 @@
+machine: x86_64, 2 cpu(s), python 3.13.18
+single core, pure Python stdlib; a GPU cracker is far faster on the fast rows
+
+algorithm                          per hash       hashes/s |     rockyou wordlist (14.3M) |          8 lowercase letters | 8 chars, mixed case + digits
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+md5                                  0.4 us      2,710,027 |                        5.3 s |                       21.4 h |                    2.6 years
+sha1                                 0.3 us      3,134,796 |                        4.6 s |                       18.5 h |                    2.2 years
+sha256                               0.3 us      3,236,246 |                        4.4 s |                       17.9 h |                    2.1 years
+pbkdf2_sha256 1,000 iters          128.2 us          7,800 |                     30.6 min |                   309.9 days |                  887.0 years
+pbkdf2_sha256 100,000 iters         12.9 ms             78 |                     2.1 days |                   85.3 years |               89,173.7 years
+pbkdf2_sha256 600,000 iters         77.5 ms             13 |                    12.9 days |                  512.7 years |              536,082.6 years
+scrypt n=2^14 r=8 p=1               26.7 ms             38 |                     4.4 days |                  176.4 years |              184,422.4 years
+scrypt n=2^15 r=8 p=1               56.9 ms             18 |                     9.5 days |                  376.8 years |              393,922.2 years
+scrypt n=2^17 r=8 p=1              276.3 ms              4 |                    45.9 days |                1,828.7 years |            1,911,984.1 years

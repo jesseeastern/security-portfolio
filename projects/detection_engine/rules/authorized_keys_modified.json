@@ -1,0 +1,9 @@
+{
+  "id": "authorized-keys-modified",
+  "title": "SSH authorized_keys file written",
+  "severity": "high",
+  "mitre": ["T1098.004"],
+  "where": {"event": "file_write"},
+  "match": {"path|endswith": "/.ssh/authorized_keys"},
+  "description": "Any write to an authorized_keys file. Legitimate on a new host build, rare afterwards. Expect to tune by process.name or user."
+}

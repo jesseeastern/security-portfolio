@@ -1,0 +1,12 @@
+{
+  "id": "download-to-tmp",
+  "title": "Download tool writing into /tmp or /dev/shm",
+  "severity": "medium",
+  "mitre": ["T1105"],
+  "where": {"event": "process_exec"},
+  "match": {
+    "process.name": ["curl", "wget"],
+    "process.cmdline|re": "(-o|-O|--output)\\s*/(tmp|dev/shm)/"
+  },
+  "description": "curl or wget saving output under /tmp or /dev/shm. Common first step after initial access. Noisy on build hosts; scope with host tags."
+}

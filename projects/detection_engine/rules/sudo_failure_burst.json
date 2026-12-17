@@ -1,0 +1,15 @@
+{
+  "id": "sudo-failures-burst",
+  "title": "Repeated sudo failures by one user",
+  "severity": "low",
+  "mitre": ["T1548.003"],
+  "where": {"event": "sudo"},
+  "match": {"outcome": "failure"},
+  "preceded_by": {
+    "match": {"outcome": "failure"},
+    "same": ["host", "user"],
+    "count": 3,
+    "within_seconds": 300
+  },
+  "description": "Fourth or later sudo failure by the same user on the same host inside five minutes. Usually a typo streak; sometimes someone probing what an account can do."
+}

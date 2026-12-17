@@ -1,0 +1,15 @@
+{
+  "id": "ssh-success-after-failures",
+  "title": "SSH login success after repeated failures from the same source",
+  "severity": "high",
+  "mitre": ["T1110.003", "T1078.003"],
+  "where": {"event": "ssh_login"},
+  "match": {"outcome": "success"},
+  "preceded_by": {
+    "match": {"outcome": "failure"},
+    "same": ["src_ip"],
+    "count": 5,
+    "within_seconds": 600
+  },
+  "description": "A source IP that failed at least 5 SSH logins in the last 10 minutes and then succeeded. This is the brute force pattern that matters; failures alone are just noise."
+}

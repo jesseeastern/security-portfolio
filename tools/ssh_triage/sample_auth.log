@@ -1,0 +1,75 @@
+Dec 14 02:55:00 web-01 sshd[4101]: Accepted publickey for sysadmin from 192.0.2.10 port 51022 ssh2: ED25519 SHA256:k9Q1f0ZkL3p8s6d9xYv2sQ0mA3jW7c5nR4tB8eU1hGk
+Dec 14 02:55:00 web-01 sshd[4101]: pam_unix(sshd:session): session opened for user sysadmin(uid=1001) by (uid=0)
+Dec 14 03:00:30 web-01 sshd[4105]: Invalid user admin from 198.51.100.212 port 41244
+Dec 14 03:00:30 web-01 sshd[4105]: Failed password for invalid user admin from 198.51.100.212 port 47817 ssh2
+Dec 14 03:01:13 web-01 sshd[4104]: Accepted publickey for dev from 192.0.2.25 port 50218 ssh2: ED25519 SHA256:Q2mN8vB4xC6zL1kP9sD3fG5hJ7rT0yW2eA4iO6uX8cV
+Dec 14 03:01:13 web-01 sshd[4104]: pam_unix(sshd:session): session opened for user dev(uid=1002) by (uid=0)
+Dec 14 03:03:28 web-01 sshd[4106]: Invalid user pi from 198.51.100.212 port 49809
+Dec 14 03:03:28 web-01 sshd[4106]: Failed password for invalid user pi from 198.51.100.212 port 58172 ssh2
+Dec 14 03:06:09 web-01 sshd[4107]: Invalid user pi from 198.51.100.212 port 43855
+Dec 14 03:06:09 web-01 sshd[4107]: Failed password for invalid user pi from 198.51.100.212 port 43736 ssh2
+Dec 14 03:10:48 web-01 sshd[4108]: Invalid user pi from 198.51.100.212 port 56959
+Dec 14 03:10:48 web-01 sshd[4108]: Failed password for invalid user pi from 198.51.100.212 port 53332 ssh2
+Dec 14 03:12:07 web-01 sshd[4112]: Failed password for root from 203.0.113.57 port 50291 ssh2
+Dec 14 03:12:22 web-01 sshd[4114]: Invalid user admin from 203.0.113.57 port 49620
+Dec 14 03:12:22 web-01 sshd[4114]: Failed password for invalid user admin from 203.0.113.57 port 49620 ssh2
+Dec 14 03:12:30 web-01 sshd[4117]: Invalid user admin from 203.0.113.57 port 52394
+Dec 14 03:12:30 web-01 sshd[4117]: Failed password for invalid user admin from 203.0.113.57 port 52394 ssh2
+Dec 14 03:12:41 web-01 sshd[4119]: Invalid user ubuntu from 203.0.113.57 port 45678
+Dec 14 03:12:41 web-01 sshd[4119]: Failed password for invalid user ubuntu from 203.0.113.57 port 45678 ssh2
+Dec 14 03:12:52 web-01 sshd[4123]: Invalid user ubuntu from 203.0.113.57 port 44074
+Dec 14 03:12:52 web-01 sshd[4123]: Failed password for invalid user ubuntu from 203.0.113.57 port 44074 ssh2
+Dec 14 03:13:08 web-01 sshd[4126]: Invalid user ubuntu from 203.0.113.57 port 44613
+Dec 14 03:13:08 web-01 sshd[4126]: Failed password for invalid user ubuntu from 203.0.113.57 port 44613 ssh2
+Dec 14 03:13:21 web-01 sshd[4127]: Invalid user test from 203.0.113.57 port 46761
+Dec 14 03:13:21 web-01 sshd[4127]: Failed password for invalid user test from 203.0.113.57 port 46761 ssh2
+Dec 14 03:13:37 web-01 sshd[4110]: Invalid user root from 198.51.100.212 port 43463
+Dec 14 03:13:37 web-01 sshd[4110]: Failed password for invalid user root from 198.51.100.212 port 46126 ssh2
+Dec 14 03:13:40 web-01 sshd[4130]: Invalid user test from 203.0.113.57 port 45710
+Dec 14 03:13:40 web-01 sshd[4130]: Failed password for invalid user test from 203.0.113.57 port 45710 ssh2
+Dec 14 03:13:53 web-01 sshd[4131]: Invalid user test from 203.0.113.57 port 46013
+Dec 14 03:13:53 web-01 sshd[4131]: Failed password for invalid user test from 203.0.113.57 port 46013 ssh2
+Dec 14 03:14:01 web-01 sshd[4134]: Invalid user oracle from 203.0.113.57 port 48643
+Dec 14 03:14:01 web-01 sshd[4134]: Failed password for invalid user oracle from 203.0.113.57 port 48643 ssh2
+Dec 14 03:14:18 web-01 sshd[4137]: Invalid user oracle from 203.0.113.57 port 53091
+Dec 14 03:14:18 web-01 sshd[4137]: Failed password for invalid user oracle from 203.0.113.57 port 53091 ssh2
+Dec 14 03:14:29 web-01 sshd[4140]: Invalid user oracle from 203.0.113.57 port 59215
+Dec 14 03:14:29 web-01 sshd[4140]: Failed password for invalid user oracle from 203.0.113.57 port 59215 ssh2
+Dec 14 03:14:40 web-01 sshd[4143]: Invalid user postgres from 203.0.113.57 port 59880
+Dec 14 03:14:40 web-01 sshd[4143]: Failed password for invalid user postgres from 203.0.113.57 port 59880 ssh2
+Dec 14 03:14:52 web-01 sshd[4146]: Invalid user postgres from 203.0.113.57 port 59959
+Dec 14 03:14:52 web-01 sshd[4146]: Failed password for invalid user postgres from 203.0.113.57 port 59959 ssh2
+Dec 14 03:15:13 web-01 sshd[4150]: Invalid user git from 203.0.113.57 port 53526
+Dec 14 03:15:13 web-01 sshd[4150]: Failed password for invalid user git from 203.0.113.57 port 53526 ssh2
+Dec 14 03:15:32 web-01 sshd[4152]: Invalid user git from 203.0.113.57 port 55539
+Dec 14 03:15:32 web-01 sshd[4152]: Failed password for invalid user git from 203.0.113.57 port 55539 ssh2
+Dec 14 03:15:41 web-01 sshd[4156]: Invalid user git from 203.0.113.57 port 54070
+Dec 14 03:15:41 web-01 sshd[4156]: Failed password for invalid user git from 203.0.113.57 port 54070 ssh2
+Dec 14 03:15:52 web-01 sshd[4159]: Failed password for deploy from 203.0.113.57 port 49911 ssh2
+Dec 14 03:16:11 web-01 sshd[4163]: Failed password for deploy from 203.0.113.57 port 45152 ssh2
+Dec 14 03:16:20 web-01 sshd[4111]: Invalid user pi from 198.51.100.212 port 47077
+Dec 14 03:16:20 web-01 sshd[4111]: Failed password for invalid user pi from 198.51.100.212 port 46528 ssh2
+Dec 14 03:16:21 web-01 sshd[4167]: Invalid user backup from 203.0.113.57 port 53275
+Dec 14 03:16:21 web-01 sshd[4167]: Failed password for invalid user backup from 203.0.113.57 port 53275 ssh2
+Dec 14 03:16:36 web-01 sshd[4170]: Invalid user backup from 203.0.113.57 port 49951
+Dec 14 03:16:36 web-01 sshd[4170]: Failed password for invalid user backup from 203.0.113.57 port 49951 ssh2
+Dec 14 03:16:48 web-01 sshd[4173]: Invalid user backup from 203.0.113.57 port 59583
+Dec 14 03:16:48 web-01 sshd[4173]: Failed password for invalid user backup from 203.0.113.57 port 59583 ssh2
+Dec 14 03:17:02 web-01 sshd[4174]: Invalid user user from 203.0.113.57 port 51187
+Dec 14 03:17:02 web-01 sshd[4174]: Failed password for invalid user user from 203.0.113.57 port 51187 ssh2
+Dec 14 03:17:15 web-01 sshd[4177]: Invalid user user from 203.0.113.57 port 53984
+Dec 14 03:17:15 web-01 sshd[4177]: Failed password for invalid user user from 203.0.113.57 port 53984 ssh2
+Dec 14 03:17:25 web-01 sshd[4179]: Invalid user user from 203.0.113.57 port 47987
+Dec 14 03:17:25 web-01 sshd[4179]: Failed password for invalid user user from 203.0.113.57 port 47987 ssh2
+Dec 14 03:17:36 web-01 sshd[4180]: Invalid user ftp from 203.0.113.57 port 46014
+Dec 14 03:17:36 web-01 sshd[4180]: Failed password for invalid user ftp from 203.0.113.57 port 46014 ssh2
+Dec 14 03:17:54 web-01 sshd[4182]: Invalid user pi from 203.0.113.57 port 48161
+Dec 14 03:17:54 web-01 sshd[4182]: Failed password for invalid user pi from 203.0.113.57 port 48161 ssh2
+Dec 14 03:18:24 web-01 sshd[4184]: Accepted password for deploy from 203.0.113.57 port 44712 ssh2
+Dec 14 03:18:24 web-01 sshd[4184]: pam_unix(sshd:session): session opened for user deploy(uid=1003) by (uid=0)
+Dec 14 03:27:28 web-01 sshd[4184]: Received disconnect from 203.0.113.57 port 44712:11: disconnected by user
+Dec 14 03:27:28 web-01 sshd[4184]: Disconnected from user deploy 203.0.113.57 port 44712
+Dec 14 03:27:28 web-01 sshd[4184]: pam_unix(sshd:session): session closed for user deploy
+Dec 14 03:45:08 web-01 sshd[4188]: Accepted publickey for deploy from 203.0.113.57 port 44918 ssh2: RSA SHA256:x7Tq2Lm9vP0bN4cZ8kR1dF6gH3jS5wE2aY9uI0oQ7eM
+Dec 14 03:45:08 web-01 sshd[4188]: pam_unix(sshd:session): session opened for user deploy(uid=1003) by (uid=0)
+Dec 14 04:02:48 web-01 sshd[4190]: Accepted publickey for sysadmin from 192.0.2.10 port 51190 ssh2: ED25519 SHA256:k9Q1f0ZkL3p8s6d9xYv2sQ0mA3jW7c5nR4tB8eU1hGk

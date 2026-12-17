@@ -1,0 +1,13 @@
+{
+  "id": "shell-history-cleared",
+  "title": "Shell history cleared",
+  "severity": "medium",
+  "mitre": ["T1070.003"],
+  "where": {"event": "process_exec"},
+  "match": {"any": [
+    {"process.cmdline|re": "history\\s+-c"},
+    {"process.cmdline|re": "(rm|unlink|truncate).*\\.(bash|zsh)_history"},
+    {"process.cmdline|contains": "HISTFILE=/dev/null"}
+  ]},
+  "description": "Explicit attempts to remove command history. Occasionally done by admins; always worth a look when it follows a new login."
+}

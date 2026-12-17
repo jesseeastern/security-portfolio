@@ -1,0 +1,16 @@
+{
+  "id": "cron-reverse-shell",
+  "title": "Crontab modified with a reverse shell pattern",
+  "severity": "critical",
+  "mitre": ["T1053.003", "T1059.004"],
+  "where": {"event": "process_exec"},
+  "match": {
+    "process.name": "crontab",
+    "any": [
+      {"process.cmdline|contains": "/dev/tcp/"},
+      {"process.cmdline|re": "nc(at)?\\s+(-e|-c)"},
+      {"process.cmdline|contains": "bash -i"}
+    ]
+  },
+  "description": "crontab invoked with a command line containing a bash /dev/tcp redirect, netcat -e, or an interactive bash. Almost never legitimate."
+}

@@ -1,0 +1,18 @@
+Internal note, 2026-12-14, web-01 compromise
+
+The attacker came in from 203[.]0[.]113[.]57 after a password spray against sshd.
+Second stage was pulled from hxxp://203.0.113[.]57:8000/x86_64.tar.gz and unpacked in /tmp.
+A reverse shell cron job calls back to the same host on tcp/4444.
+
+The dropped archive hashed as:
+  md5    9e107d9d372bb6826bd81d3542a419d6
+  sha1   2fd4e1c67a2d28fced849ee1bb76e7391b93eb12
+  sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+Phishing email that preceded it used billing[.]desk[at]protonmail-lookalike[.]example and
+pointed at hxxps://login-cibc-verify[.]top/secure. The sending relay was mail-relay-9.example-sender.net.
+
+Related: CVE-2024-6387 was tested but not exploitable here (OpenSSH 9.6p1 patched).
+Techniques observed: T1110.003 (password spraying), T1053.003 (cron), T1098.004 (SSH authorized keys).
+
+Internal hosts 10.0.0.14 and 192.168.1.5 were checked and are clean. Documentation only.

